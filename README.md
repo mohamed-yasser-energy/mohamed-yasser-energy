@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Mohamed Yasser Mahmoud 👋
 
-<!--
-**mohamed-yasser-energy/mohamed-yasser-energy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Energy Engineering Student at Suez University.
 
-Here are some ideas to get you started:
+⚡ Interested in Electrical Engineering, Renewable Energy, and Power Systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+- MATLAB & Simulink
+- PVsyst
+- Arduino
+- Power Electronics
+- Solar Energy Systems
+
+Areas of Interest
+
+- Renewable Energy
+- Solar Photovoltaic Systems
+- Electrical Machines
+- Power Systems
+
+Contact
+
+- LinkedIn: [Add your LinkedIn Profile]
+
+I'm continuously learning and developing my engineering skills through academic projects and practical experience.
